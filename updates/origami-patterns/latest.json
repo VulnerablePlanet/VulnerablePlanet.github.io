@@ -1,17 +1,17 @@
 {
-  "version": "0.2.0",
-  "notes": "Origami Patterns v0.2.0",
-  "pub_date": "2026-12-16T00:05:33Z",
-  "page": "https://github.com/VulnerablePlanet/origami-patterns/releases/tag/v0.2.0",
+  "version": "0.2.1",
+  "notes": "Origami Patterns v0.2.1",
+  "pub_date": "2026-12-17T17:58:21Z",
+  "page": "https://github.com/VulnerablePlanet/origami-patterns/releases/tag/v0.2.1",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/VulnerablePlanet/origami-patterns/releases/download/v0.2.0/origami-patterns_0.2.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVUNzJLYWxRckVGcjFmbDRQWXNPdTRETjZlUDVzN2FpTm52SkN0c2RZNGZWZWpkd2dzbGdpL0RJZGNUZitrSzhZU1djYzI4aStHYVlTT2I2NEZ6R0xIT0JUWnQxalZydFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc5NTMzCWZpbGU6b3JpZ2FtaS1wYXR0ZXJuc18wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKZnJyRE55akg1MG9wYXEyM1drMUFMdFI0Tkc2cnNzcVYyOGFQbk9scmNuWFBpMUJJQS9wSVJvTUd3Ky9COUtrNVo4M3NERG5NRUFzZTU5TGY1Q1VlRGc9PQo=",
+      "url": "https://github.com/VulnerablePlanet/origami-patterns/releases/download/v0.2.1/origami-patterns_0.2.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVUNzJLYWxRckVGci80K2c1Um1PemlnQnJCOVdkTUx2V0tRR3A1eHJCRy9LWDA2TVVHRG0rd1lkZDUwZzJyRktxdE9VVGovcEhDOUdMUU9yMkd0bURORFYxWmVoSmEzZWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMwMzAxCWZpbGU6b3JpZ2FtaS1wYXR0ZXJuc18wLjIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEKRkVDa0VzYTFOME1yMG9iMDVIYkZvb0ZmZ2lndzRuZXlISkZFQjhOWlJJK1EzZHpabmFkUnJEdUR1VXVhRGNYQ1Y0Zkc0K1IxcDNjRnRET00wVm1mQ1E9PQo=",
       "format": "nsis"
     },
     "linux-x86_64": {
-      "url": "https://github.com/VulnerablePlanet/origami-patterns/releases/download/v0.2.0/origami-patterns_0.2.0_x86_64.AppImage",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVUNzJLYWxRckVGcjZ2M1BIVkhqSFNpK2F4cTFRZnVQNlRjY2x5MkkwS01xZFVFVTJPNHJvL2FPOUI4ZWxZL3Z4Szc5MVlXWkVGTkQ2T2FvcnNwNHgwWmRvNzhkT0FkQkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc5NTMzCWZpbGU6b3JpZ2FtaS1wYXR0ZXJuc18wLjIuMF94ODZfNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjIuMApTM1kzZTdCUWlvTm5FVTNlQzBYNnFBaGRzSEdEWUdTa3NsTE1iR3lBeGUrTWpVd2xtKzJkVUcrNEc2alpJWEpHTEtEdW80cnJlV1F2VUV4VlpkS01CZz09Cg==",
+      "url": "https://github.com/VulnerablePlanet/origami-patterns/releases/download/v0.2.1/origami-patterns_0.2.1_x86_64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkKUlVUNzJLYWxRckVGcnlaZGtGbHJjZlZ1dkhpUlhBWDJrMUFFUUM5b3ZsTUVQOHJndUFleGY5Rlo3NzFqUU9lYUMyY0VUa0lLbGd4cjAwRk9qWWh3MTBLa2hTRVdlZlk4dHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMwMzAxCWZpbGU6b3JpZ2FtaS1wYXR0ZXJuc18wLjIuMV94ODZfNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjIuMQpxa2wvR0c0cDFGZnNVbEpvZGpSQ3FKY3ZadDN5RlFLNVFoYmdFRDlZM2JPSk9LdGF5T3NXVVo3SnJkdHdwbzNUMHRUa1NvVjB5LzIrS2VnOVFNc2xBUT09Cg==",
       "format": "appimage"
     }
   }
